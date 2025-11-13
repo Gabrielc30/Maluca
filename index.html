@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Maluca - Cafetería de especialidad en Montecarlo, Misiones. Café artesanal, desayunos y pastelería. Visitá el nuevo punto de encuentro en el corazón de Misiones. Abiertos todos los días.">
+    <meta name="keywords" content="cafetería en Montecarlo, café de especialidad Montecarlo, Maluca Café, cafetería en Misiones, café artesanal Misiones, desayunos en Montecarlo, pastelería artesanal Misiones, dónde tomar café en Montecarlo, cafetería especialidad Argentina">
+    <meta name="author" content="Maluca Cafetería">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Maluca - Cafetería de Especialidad en Montecarlo, Misiones">
+    <meta property="og:description" content="La nueva joya de Montecarlo. Café de especialidad, desayunos y pastelería artesanal en el corazón de Misiones. Visitanos hoy.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://malucacafe.com">
+    <meta property="og:image" content="https://malucacafe.com/images/maluca-og.jpg">
+    <meta property="og:locale" content="es_AR">
+    
+    <title>Maluca - Cafetería de Especialidad | Montecarlo, Misiones</title>
+    
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "Maluca Cafetería",
+      "image": "https://malucacafe.com/images/maluca-cafe.jpg",
+      "description": "Cafetería de especialidad en Montecarlo, Misiones. Café artesanal, desayunos y pastelería.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Principal 456",
+        "addressLocality": "Montecarlo",
+        "addressRegion": "Misiones",
+        "postalCode": "3384",
+        "addressCountry": "AR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -26.568637300000002,
+        "longitude": -54.756033599999995
+      },
+      "telephone": "+54 9 3751 123456",
+      "email": "hola@malucacafe.com",
+      "url": "https://malucacafe.com",
+      "priceRange": "$$",
+      "servesCuisine": "Café, Desayunos, Pastelería",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "07:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "08:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "08:00",
+          "closes": "19:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/malucacafe",
+        "https://www.instagram.com/malucacafe"
+      ]
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'beige': '#F7F3E9',
+                        'warm-beige': '#E8DDD4',
+                        'gold': '#D4AF37',
+                        'dark-gold': '#B8941F',
+                        'cream': '#FBF8F1',
+                        'coffee': '#8B4513',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-900 bg-cream overflow-x-hidden">
+    
+    <!-- Navigation -->
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:fixed md:block top-6 left-1/2 transform -translate-x-1/2 z-50 glass-effect rounded-full px-8 py-3 animate-fade-in" role="navigation" aria-label="Navegación principal">
+        <ul class="flex space-x-8 text-sm font-medium">
+            <li><a href="#inicio" class="text-gray-700 hover:text-gold transition-colors">Inicio</a></li>
+            <li><a href="#historia" class="text-gray-700 hover:text-gold transition-colors">Nuestra Visión</a></li>
+            <li><a href="#menu" class="text-gray-700 hover:text-gold transition-colors">Menú</a></li>
+            <li><a href="#galeria" class="text-gray-700 hover:text-gold transition-colors">Galería</a></li>
+            <li><a href="#contacto" class="text-gray-700 hover:text-gold transition-colors">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="md:hidden fixed top-0 left-0 right-0 z-50 glass-effect">
+        <div class="flex items-center justify-between px-6 py-4">
+            <!-- Logo Maluca -->
+            <div class="font-serif text-2xl font-bold gradient-text">Maluca</div>
+            
+            <!-- Hamburger Button -->
+            <button id="mobile-menu-button" class="text-gray-700 hover:text-gold transition-colors p-2" aria-label="Menú" aria-expanded="false">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path class="hamburger-line-1" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16"></path>
+                    <path class="hamburger-line-2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16"></path>
+                    <path class="hamburger-line-3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="md:hidden fixed inset-0 z-40 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <div class="absolute inset-0 bg-cream">
+            <nav class="flex flex-col items-center justify-center h-full px-8" role="navigation" aria-label="Navegación móvil">
+                <ul class="space-y-8 text-center">
+                    <li><a href="#inicio" class="mobile-menu-link block text-2xl font-semibold text-gray-800 hover:text-gold transition-colors">Inicio</a></li>
+                    <li><a href="#historia" class="mobile-menu-link block text-2xl font-semibold text-gray-800 hover:text-gold transition-colors">Nuestra Visión</a></li>
+                    <li><a href="#menu" class="mobile-menu-link block text-2xl font-semibold text-gray-800 hover:text-gold transition-colors">Menú</a></li>
+                    <li><a href="#galeria" class="mobile-menu-link block text-2xl font-semibold text-gray-800 hover:text-gold transition-colors">Galería</a></li>
+                    <li><a href="#contacto" class="mobile-menu-link block text-2xl font-semibold text-gray-800 hover:text-gold transition-colors">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-cream via-beige to-warm-beige">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0" aria-hidden="true">
+            <div class="absolute top-20 left-20 w-72 h-72 bg-gradient-to-br from-gold/20 to-transparent rounded-full animate-float"></div>
+            <div class="absolute bottom-32 right-32 w-96 h-96 bg-gradient-to-tl from-warm-beige/40 to-transparent rounded-full animate-float animation-delay-2"></div>
+            <div class="absolute top-1/2 left-10 w-48 h-48 border-2 border-gold/30 rounded-full animate-float animation-delay-4"></div>
+            <div class="absolute bottom-20 left-1/3 w-32 h-32 bg-gold/10 rounded-full animate-float animation-delay-1"></div>
+        </div>
+
+        <!-- Coffee Decorations -->
+        <div class="absolute top-1/4 right-1/4 text-6xl text-gold/20 animate-float coffee-steam" aria-hidden="true">☕</div>
+        <div class="absolute bottom-1/3 left-1/4 text-4xl text-gold/15 animate-float animation-delay-3" aria-hidden="true">🫘</div>
+
+        <!-- Hero Content -->
+        <div class="text-center px-6 max-w-6xl mx-auto relative z-10">
+            <header class="mb-8">
+                <h1 class="font-serif text-5xl sm:text-7xl md:text-9xl font-black mb-6 leading-none">
+                    <span class="gradient-text text-shadow">Maluca</span>
+                </h1>
+                <div class="w-32 h-1 bg-gradient-to-r from-gold to-dark-gold mx-auto mb-8 animate-glow"></div>
+            </header>
+            
+            <p class="text-xl sm:text-2xl md:text-3xl text-gray-800 mb-6 font-light text-shadow">
+                Cafetería de especialidad
+            </p>
+            <p class="text-lg sm:text-xl md:text-2xl text-gray-700 mb-12 font-light">
+                Tu lugar para desayunos, meriendas y café de especialidad en Montecarlo, Misiones
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                <button class="group relative bg-black text-white px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold overflow-hidden transition-all duration-500 hover:scale-105 hover:shadow-2xl rounded-md">
+                    <span class="relative z-10"><a href="#contacto">Visitá Maluca en Montecarlo Hoy</a></span>
+                    <div class="absolute inset-0 bg-gradient-to-r from-gold to-dark-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+                </button>
+                
+                <a href="#menu" class="group border-2 border-gold text-gold px-8 sm:px-10 py-4 sm:py-5 text-base sm:text-lg font-semibold hover:bg-gold hover:text-white transition-all duration-300 hover:scale-105 rounded-md inline-block">
+                    Ver Nuestro Menú Completo
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2" aria-label="Desplazar hacia abajo">
+            <div class="flex flex-col items-center animate-bounce">
+                <span class="text-gold text-sm mb-2 font-medium">Descubre más</span>
+                <div class="w-8 h-12 border-2 border-gold rounded-full flex justify-center">
+                    <div class="w-1 h-4 bg-gold rounded-full mt-2 animate-pulse"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historia Section -->
+    <section id="historia" class="py-20 sm:py-32 px-6 bg-white relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-cream to-transparent" aria-hidden="true"></div>
+        <div class="absolute -top-20 -right-20 w-80 h-80 bg-gradient-to-br from-beige/30 to-transparent rounded-full" aria-hidden="true"></div>
+        
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Text Content -->
+                <article class="space-y-8">
+                    <div>
+                        <span class="text-gold text-sm font-semibold tracking-wider uppercase">NUESTRA HISTORIA</span>
+                        <h2 class="font-serif text-4xl sm:text-5xl font-bold mt-4 mb-6 leading-tight">
+                            La Nueva Cafetería de Especialidad en <span class="text-gold">Montecarlo, Misiones</span>
+                        </h2>
+                    </div>
+                    
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Maluca ha llegado a Montecarlo, Misiones para revolucionar la cultura del café. Somos la nueva cafetería de especialidad que está transformando la experiencia cafetera en la región. Desde desayunos completos hasta meriendas especiales, somos el nuevo punto de encuentro para quienes buscan el mejor café de Montecarlo
+                    </p>
+                    
+                    <!-- Bloque de ubicación y horarios destacado -->
+                    <div class="bg-gold/10 rounded-2xl p-6 my-8 border-l-4 border-gold">
+                        <p class="text-gray-800 font-semibold text-lg mb-2">
+                            📍 Café de especialidad en el centro de Montecarlo, Misiones
+                        </p>
+                        <p class="text-gray-700">
+                            🕐 Abierto de miércoles a domingos: 8:00 a 11:30am y 16:30 a 20:30pm 
+                        </p>
+                        <p class="text-gray-700">
+                            Av. el Libertador 4355 - A 6 cuadras de la plaza San Martín
+                        </p>
+                    </div>
+                    
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Después de viajar por el mundo y estudiar los mejores cafés, hemos traído a Montecarlo una propuesta única: café de origen, tostado artesanal y una experiencia gastronómica que ya está conquistando paladares.
+                    </p>
+                    
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Cada grano es seleccionado con amor, cada receta perfeccionada con paciencia, y cada rincón diseñado para que Montecarlo tenga el café que se merece.
+                    </p>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 pt-8">
+                        <div class="text-center">
+                            <div class="font-serif text-3xl sm:text-4xl font-bold text-gold">2025</div>
+                            <div class="text-sm text-gray-600 mt-2">Recién Abierto</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-serif text-3xl sm:text-4xl font-bold text-gold">100%</div>
+                            <div class="text-sm text-gray-600 mt-2">Café de Especialidad</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="font-serif text-3xl sm:text-4xl font-bold text-gold">#1</div>
+                            <div class="text-sm text-gray-600 mt-2">Nuevo en Montecarlo</div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Image/Promise Card -->
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 sm:p-12 hover-lift">
+                        <div class="text-6xl mb-6 text-center">☀️</div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-center mb-8">Nuestra Promesa</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="bg-white rounded-2xl p-6 shadow-sm">
+                                <h4 class="font-semibold text-lg mb-2">La Mejor Cafetería de Montecarlo</h4>
+                                <p class="text-gray-600 text-sm">Café de especialidad recién llegado a Misiones</p>
+                            </div>
+                            
+                            <div class="bg-white rounded-2xl p-6 shadow-sm">
+                                <h4 class="font-semibold text-lg mb-2">Nueva Experiencia en la Ciudad</h4>
+                                <p class="text-gray-600 text-sm">El lugar que Montecarlo estaba esperando</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 sm:py-32 px-6 bg-gradient-to-b from-white to-beige relative overflow-hidden">
+        <div class="absolute top-1/4 right-0 w-96 h-96 bg-gold/5 rounded-full blur-3xl" aria-hidden="true"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <header class="text-center mb-16">
+                <span class="text-gold text-sm font-semibold tracking-wider uppercase">NUESTRAS ESPECIALIDADES</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold mt-4 mb-6">
+                    Sabores que Conquistan <span class="text-gold">Montecarlo, Misiones</span>
+                </h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+                    La nueva propuesta gastronómica que está revolucionando el café de especialidad en Misiones
+                </p>
+            </header>
+
+            <!-- Menu Items -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Item 1 -->
+                <article class="bg-white rounded-3xl p-8 hover-lift shadow-lg">
+                    <div class="text-5xl mb-6 text-center">☕</div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Chocolatada Maluca</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Nuestra especialidad de la casa: espresso perfectamente equilibrado con chocolate 
+                        artesanal y leche espumada. Una combinación única que conquista paladares.
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <button class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-dark-gold transition-colors">
+                            Ver
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Item 2 -->
+                <article class="bg-white rounded-3xl p-8 hover-lift shadow-lg">
+                    <div class="text-5xl mb-6 text-center">❄️</div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Frappés</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Espresso con hielo triturado, leche, caramelo, Nutella y chocolate. 
+                        Refrescante y delicioso, perfecto para los días cálidos de Misiones.
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <button class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-dark-gold transition-colors">
+                            Ver
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Item 3 -->
+                <article class="bg-white rounded-3xl p-8 hover-lift shadow-lg">
+                    <div class="text-5xl mb-6 text-center">🥐</div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Medialunas</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Medialunas recién horneadas, crocantes por fuera y suaves por dentro. 
+                        Disponibles solas o en nuestros combos especiales con café.
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <button class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-dark-gold transition-colors">
+                            Ver
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Item 4 -->
+                <article class="bg-white rounded-3xl p-8 hover-lift shadow-lg">
+                    <div class="text-5xl mb-6 text-center">🍰</div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Tortas Artesanales</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Selva negra, moca y carrot cake. Postres elaborados artesanalmente 
+                        que complementan perfectamente tu café. Cada porción es una obra maestra.
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <button class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-dark-gold transition-colors">
+                            Ver
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Item 5 -->
+                <article class="bg-white rounded-3xl p-8 hover-lift shadow-lg">
+                    <div class="text-5xl mb-6 text-center">🥪</div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Salados</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Croissants y medialunas de jamón y queso, chipas, sandwiches de ciabatta 
+                        y tostadas. Opciones perfectas para desayunos y meriendas.
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <button class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-dark-gold transition-colors">
+                            Ver
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Item 6 -->
+                <article class="bg-white rounded-3xl p-8 hover-lift shadow-lg">
+                    <div class="text-5xl mb-6 text-center">🧃</div>
+                    <h3 class="font-serif text-2xl font-bold mb-4">Jugos & Licuados</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Naranja exprimida y licuados de banana, ananá, durazno y frutilla. 
+                        Bebidas naturales y refrescantes para acompañar tu visita.
+                    </p>
+                    <div class="flex items-center justify-center">
+                        <button class="bg-gold text-white px-8 py-3 rounded-full font-semibold hover:bg-dark-gold transition-colors">
+                            Ver
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="text-center mb-16">
+                <button class="bg-black text-white px-12 py-5 text-lg font-semibold rounded-full hover:scale-105 transition-all duration-300 shadow-xl">
+                    Descubre Todo Nuestro Menú
+                </button>
+            </div>
+
+            <!-- Categorías del Menú -->
+            <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 sm:p-12">
+                <h3 class="font-serif text-3xl font-bold text-center mb-12">Nuestras Categorías</h3>
+                
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Cafés -->
+                    <div class="bg-white rounded-2xl p-6 text-center hover-lift">
+                        <div class="text-4xl mb-4">☕</div>
+                        <h4 class="font-serif text-xl font-bold mb-3 text-gold">Cafés</h4>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>Espresso</li>
+                            <li>Espresso doble</li>
+                            <li>Latte</li>
+                            <li>Flat White</li>
+                            <li>Americano</li>
+                            <li>Cortado</li>
+                            <li>Submarino</li>
+                        </ul>
+                    </div>
+
+                    <!-- Dulces -->
+                    <div class="bg-white rounded-2xl p-6 text-center hover-lift">
+                        <div class="text-4xl mb-4">🍰</div>
+                        <h4 class="font-serif text-xl font-bold mb-3 text-gold">Dulces</h4>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>Medialunas</li>
+                            <li>Alfajor de chocolate</li>
+                            <li>Brownies</li>
+                            <li>Tartas</li>
+                            <li>Torta selva negra</li>
+                            <li>Torta moca</li>
+                            <li>Carrot cake</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fríos -->
+                    <div class="bg-white rounded-2xl p-6 text-center hover-lift">
+                        <div class="text-4xl mb-4">❄️</div>
+                        <h4 class="font-serif text-xl font-bold mb-3 text-gold">Fríos</h4>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>Ice Latte</li>
+                            <li>Ice Capuccino</li>
+                            <li>Frappés</li>
+                            <li>Frappuccino</li>
+                            <li>Café Tonic</li>
+                            <li>Afogato</li>
+                        </ul>
+                    </div>
+
+                    <!-- Promos -->
+                    <div class="bg-white rounded-2xl p-6 text-center hover-lift">
+                        <div class="text-4xl mb-4">⭐</div>
+                        <h4 class="font-serif text-xl font-bold mb-3 text-gold">Promos</h4>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>Latte + Medialuna</li>
+                            <li>Latte + 2 Medialunas</li>
+                            <li>Latte + Chipa</li>
+                            <li>Latte + Tostada J&Q</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="py-20 sm:py-32 px-6 bg-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <header class="text-center mb-16">
+                <span class="text-gold text-sm font-semibold tracking-wider uppercase">NUESTRO HOGAR EN MONTECARLO</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold mt-4 mb-6">
+                    El Nuevo Lugar <span class="text-gold">de Encuentro</span>
+                </h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+                    Cada rincón ha sido diseñado para crear momentos memorables en el corazón de Misiones
+                </p>
+            </header>
+
+            <!-- Gallery Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Feature 1 -->
+                <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 hover-lift text-center">
+                    <div class="text-6xl mb-6">☕</div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Café Artesanal</h3>
+                    <p class="text-gray-600">Preparado con maestría</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 hover-lift text-center lg:col-span-2">
+                    <div class="text-6xl mb-6">🏪</div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Ambiente Acogedor</h3>
+                    <p class="text-gray-600">El nuevo punto de encuentro de Montecarlo</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 hover-lift text-center lg:col-span-2">
+                    <div class="text-6xl mb-6">🥐</div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Repostería Fresca</h3>
+                    <p class="text-gray-600">Horneada diariamente</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 hover-lift text-center">
+                    <div class="text-6xl mb-6">👥</div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Momentos Especiales</h3>
+                    <p class="text-gray-600">Compartidos con quienes amas</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 hover-lift text-center sm:col-span-2 lg:col-span-3">
+                    <div class="text-6xl mb-6">✨</div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Detalles que Importan</h3>
+                    <p class="text-gray-600">Cada elemento cuidadosamente seleccionado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 sm:py-32 px-6 bg-gradient-to-b from-white to-cream relative overflow-hidden">
+        <div class="max-w-6xl mx-auto relative z-10">
+            <header class="text-center mb-16">
+                <span class="text-gold text-sm font-semibold tracking-wider uppercase">VISÍTANOS</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold mt-4 mb-6">
+                    Te <span class="text-gold">Esperamos</span>
+                </h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+                    Estamos en el corazón de Montecarlo, Misiones, listos para crear momentos únicos contigo
+                </p>
+            </header>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Location Card -->
+                <div class="bg-gradient-to-br from-beige to-warm-beige rounded-3xl p-8 sm:p-10">
+                    <div class="text-5xl mb-6 text-center">📍</div>
+                    <h3 class="font-serif text-2xl font-bold text-center mb-6">Encuéntranos Aquí</h3>
+                    
+                    <!-- Google Maps -->
+                    <div class="mb-6 rounded-2xl overflow-hidden shadow-lg">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3568.4903070955716!2d-54.756033599999995!3d-26.568637300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f779cd47791e3d%3A0x333b77438cfefcf4!2sCaf%C3%A9%20Maluca!5e0!3m2!1ses!2sar!4v1762738910101!5m2!1ses!2sar" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Maluca Cafetería en Montecarlo, Misiones"></iframe>
+                    </div>
+                    
+                    <div class="space-y-4 text-center">
+                        <p class="text-lg font-semibold">Av. el Libertador 4355</p>
+                        <p class="text-gray-700">Montecarlo, Misiones, Argentina</p>
+                        <p class="text-gold font-medium">En el centro de la ciudad - A 6 cuadras de la plaza San Martín</p>
+                        <a href="https://maps.google.com/?q=Café+Maluca+Montecarlo+Misiones" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 bg-gold text-white px-6 py-3 rounded-full font-semibold hover:bg-dark-gold transition-colors">
+                            📍 Ver en Google Maps
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    <!-- Hours -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg">
+                        <div class="flex items-center mb-6">
+                            <span class="text-3xl mr-4">🕐</span>
+                            <h3 class="font-serif text-xl font-bold">Horarios </h3>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-700">Miércoles a Sábados:</span>
+                                <span class="font-semibold text-gold">8-11:30 AM y 16:30-20:30 PM</span>
+                            </div>
+                    
+                            <div class="flex justify-between items-center">
+                                <span class="text-gray-700">Domingos:</span>
+                                <span class="font-semibold text-gold">16:30-20:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details -->
+                    <div class="bg-white rounded-3xl p-8 shadow-lg">
+                        <div class="flex items-center mb-6">
+                            <span class="text-3xl mr-4">📞</span>
+                            <h3 class="font-serif text-xl font-bold">Mantente Conectado</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <span class="text-gold mr-3">📱</span>
+                                <a href="tel:+5255512345678" class="text-gray-700 hover:text-gold transition-colors">
+                                    +54 9 3751 41-9822
+                                </a>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-gold mr-3">✉️</span>
+                                <a href="mailto:hola@malucacafe.com" class="text-gray-700 hover:text-gold transition-colors">
+                                    cafeteriamaluca@gmail.com
+                                </a>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-gold mr-3">📷</span>
+                                <a href="#" class="text-gray-700 hover:text-gold transition-colors">
+                                    @cafemaluca
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pre-launch CTA -->
+            <div class="mt-12 bg-gradient-to-r from-gold to-dark-gold rounded-3xl p-8 sm:p-12 text-center text-white">
+                <h3 class="font-serif text-3xl sm:text-4xl font-bold mb-4">Viví la Experiencia Maluca en Misiones</h3>
+                <p class="text-lg mb-8 max-w-2xl mx-auto">
+                    Te esperamos en el corazón de Montecarlo. Conocé la nueva cafetería de especialidad que está transformando la cultura del café en la región.
+                </p>
+                <button class="bg-white text-gold px-10 py-4 text-lg font-semibold rounded-full hover:scale-105 transition-all duration-300 shadow-xl">
+                    <a href="https://www.google.com/maps/dir//Café+Maluca,+Av.+el+Libertador+4355,+N3384+Montecarlo,+Misiones/@-26.56863,-54.756035,16z/data=!4m17!1m7!3m6!1s0x94f779cd47791e3d:0x333b77438cfefcf4!2sCafé+Maluca!8m2!3d-26.56863!4d-54.7560352!16s%2Fg%2F11xvtz9633!4m8!1m0!1m5!1m1!1s0x94f779cd47791e3d:0x333b77438cfefcf4!2m2!1d-54.7560352!2d-26.56863!3e2?hl=es&entry=ttu&g_ep=EgoyMDI1MTExMC4wIKXMDSoASAFQAw%3D%3D" target="_blank">📍 Cómo Llegar a Maluca</a>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16 px-6 relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-gold/5 rounded-full blur-3xl" aria-hidden="true"></div>
+        <div class="absolute bottom-0 left-0 text-9xl text-gold/5" aria-hidden="true">☕</div>
+        <div class="absolute top-1/2 right-1/4 text-6xl text-gold/5" aria-hidden="true">✨</div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="md:col-span-2">
+                    <h3 class="font-serif text-4xl font-bold mb-6 gradient-text">Maluca</h3>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-8 max-w-md">
+                        Una nueva experiencia cafetera está por nacer. Cada taza será una obra de arte y 
+                        cada momento una experiencia única que perdurará en tu memoria.
+                    </p>
+                    
+                    <!-- Social Media -->
+                    <div class="flex space-x-4">
+                        <a href="https://www.instagram.com/cafemaluca/" class="w-12 h-12 bg-gradient-to-br from-gold to-dark-gold rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300" aria-label="Instagram" target="blank">
+                            <span class="text-black font-bold">Ig</span>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gradient-to-br from-gold to-dark-gold rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300" aria-label="Wpp">
+                            <span class="text-black font-bold">Wpp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div>
+                    <h4 class="font-serif text-xl font-bold mb-6 text-gold">Navegación</h4>
+                    <nav class="space-y-3">
+                        <a href="#inicio" class="block text-gray-300 hover:text-gold transition-colors">Inicio</a>
+                        <a href="#historia" class="block text-gray-300 hover:text-gold transition-colors">Nuestra Visión</a>
+                        <a href="#menu" class="block text-gray-300 hover:text-gold transition-colors">Menú</a>
+                        <a href="#galeria" class="block text-gray-300 hover:text-gold transition-colors">Galería</a>
+                        <a href="#contacto" class="block text-gray-300 hover:text-gold transition-colors">Contacto</a>
+                    </nav>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-serif text-xl font-bold mb-6 text-gold">Próximamente</h4>
+                    <nav class="space-y-3">
+                        <a href="#" class="block text-gray-300 hover:text-gold transition-colors">Pre-Reservaciones</a>
+                        <a href="#" class="block text-gray-300 hover:text-gold transition-colors">Eventos de Apertura</a>
+                        <a href="#" class="block text-gray-300 hover:text-gold transition-colors">Membresías VIP</a>
+                        <a href="#" class="block text-gray-300 hover:text-gold transition-colors">Newsletter</a>
+                        <a href="#" class="block text-gray-300 hover:text-gold transition-colors">Gift Cards</a>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2025 Maluca Cafetería. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

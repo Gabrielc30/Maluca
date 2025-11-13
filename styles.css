@@ -1,0 +1,508 @@
+/* ==========================================================================
+   MALUCA CAFETERÍA - CUSTOM STYLES
+   Estilos separados y organizados siguiendo las mejores prácticas de CSS
+   ========================================================================== */
+
+/* ==========================================================================
+   1. ANIMACIONES Y KEYFRAMES
+   ========================================================================== */
+
+@keyframes float {
+    0%, 100% { 
+        transform: translateY(0px); 
+    }
+    50% { 
+        transform: translateY(-20px); 
+    }
+}
+
+@keyframes glow {
+    from { 
+        box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); 
+    }
+    to { 
+        box-shadow: 0 0 30px rgba(212, 175, 55, 0.6); 
+    }
+}
+
+@keyframes slideUp {
+    from { 
+        transform: translateY(50px); 
+        opacity: 0; 
+    }
+    to { 
+        transform: translateY(0); 
+        opacity: 1; 
+    }
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+    }
+    to { 
+        opacity: 1; 
+    }
+}
+
+@keyframes steam {
+    0%, 100% { 
+        opacity: 0; 
+        transform: translateX(-50%) translateY(0) rotate(0deg); 
+    }
+    50% { 
+        opacity: 1; 
+        transform: translateX(-50%) translateY(-20px) rotate(10deg); 
+    }
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+
+/* ==========================================================================
+   2. CLASES DE ANIMACIÓN
+   ========================================================================== */
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+.animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Animation Delays */
+.animation-delay-1 {
+    animation-delay: -1s;
+}
+
+.animation-delay-2 {
+    animation-delay: -2s;
+}
+
+.animation-delay-3 {
+    animation-delay: -3s;
+}
+
+.animation-delay-4 {
+    animation-delay: -4s;
+}
+
+/* ==========================================================================
+   3. EFECTOS DE VIDRIO Y GLASSMORPHISM
+   ========================================================================== */
+
+.glass-effect {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* ==========================================================================
+   4. EFECTOS DE TEXTO
+   ========================================================================== */
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #D4AF37, #B8941F);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ==========================================================================
+   5. EFECTOS DE HOVER Y TRANSFORMACIONES
+   ========================================================================== */
+
+.hover-lift {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.hover-lift:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================================================
+   6. EFECTOS ESPECIALES
+   ========================================================================== */
+
+.coffee-steam {
+    position: relative;
+    overflow: hidden;
+}
+
+.coffee-steam::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: 50%;
+    width: 4px;
+    height: 100px;
+    background: linear-gradient(to top, transparent, rgba(255, 255, 255, 0.6), transparent);
+    border-radius: 50%;
+    animation: steam 3s ease-in-out infinite;
+    transform: translateX(-50%);
+}
+
+.parallax {
+    transform: translateZ(0);
+    will-change: transform;
+}
+
+/* ==========================================================================
+   7. EFECTOS DE RIPPLE PARA BOTONES
+   ========================================================================== */
+
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+    pointer-events: none;
+}
+
+button {
+    position: relative;
+    overflow: hidden;
+}
+
+/* ==========================================================================
+   8. ESTILOS RESPONSIVE PARA NAVEGACIÓN
+   ========================================================================== */
+
+/* Mobile Menu Styles */
+#mobile-menu {
+    backdrop-filter: blur(10px);
+}
+
+#mobile-menu.active {
+    transform: translateX(0);
+}
+
+/* Hamburger Icon Animation */
+#mobile-menu-button {
+    position: relative;
+}
+
+#mobile-menu-button.active .hamburger-line-1 {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: transform 0.3s ease;
+}
+
+#mobile-menu-button.active .hamburger-line-2 {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+#mobile-menu-button.active .hamburger-line-3 {
+    transform: rotate(-45deg) translate(7px, -6px);
+    transition: transform 0.3s ease;
+}
+
+.hamburger-line-1,
+.hamburger-line-2,
+.hamburger-line-3 {
+    transition: all 0.3s ease;
+}
+
+/* Mobile Menu Links Animation */
+.mobile-menu-link {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+#mobile-menu.active .mobile-menu-link {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#mobile-menu.active .mobile-menu-link:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+#mobile-menu.active .mobile-menu-link:nth-child(2) {
+    transition-delay: 0.15s;
+}
+
+#mobile-menu.active .mobile-menu-link:nth-child(3) {
+    transition-delay: 0.2s;
+}
+
+#mobile-menu.active .mobile-menu-link:nth-child(4) {
+    transition-delay: 0.25s;
+}
+
+#mobile-menu.active .mobile-menu-link:nth-child(5) {
+    transition-delay: 0.3s;
+}
+
+/* Navegación en tablets */
+@media (min-width: 641px) and (max-width: 1024px) {
+    nav ul {
+        gap: 1rem !important;
+    }
+    
+    nav {
+        padding: 0.75rem 2rem !important;
+    }
+}
+
+/* ==========================================================================
+   9. MEJORAS DE ACCESIBILIDAD
+   ========================================================================== */
+
+/* Focus visible para navegación por teclado */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #D4AF37;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Reducción de movimiento para usuarios que lo prefieren */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* ==========================================================================
+   10. OPTIMIZACIONES DE PERFORMANCE
+   ========================================================================== */
+
+/* Mejora de renderizado */
+.hover-lift,
+.glass-effect,
+button {
+    will-change: transform;
+}
+
+/* Prevención de layout shift */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================================================
+   11. ESTILOS ESPECÍFICOS PARA SECCIONES
+   ========================================================================== */
+
+/* Hero Section */
+#inicio {
+    min-height: 100vh;
+    min-height: 100dvh; /* Mejor soporte móvil */
+}
+
+/* Mejora de legibilidad en dispositivos móviles */
+@media (max-width: 640px) {
+    section {
+        padding-top: 3rem !important;
+        padding-bottom: 3rem !important;
+    }
+    
+    h1 {
+        font-size: 3rem !important;
+        line-height: 1.1;
+    }
+    
+    h2 {
+        font-size: 2rem !important;
+        line-height: 1.2;
+    }
+}
+
+/* ==========================================================================
+   12. UTILIDADES ADICIONALES
+   ========================================================================== */
+
+/* Smooth scroll para toda la página */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Mejora de contraste para textos sobre fondos */
+.bg-gradient-to-br,
+.bg-gradient-to-r {
+    position: relative;
+}
+
+/* Prevención de overflow horizontal */
+body {
+    overflow-x: hidden;
+}
+
+/* ==========================================================================
+   13. ESTADOS DE CARGA Y TRANSICIONES
+   ========================================================================== */
+
+/* Transición suave para cambios de estado */
+* {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
+
+/* ==========================================================================
+   14. MEJORAS TIPOGRÁFICAS
+   ========================================================================== */
+
+/* Mejora de legibilidad */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+/* Mejora de espaciado en párrafos */
+p {
+    max-width: 65ch;
+}
+
+/* ==========================================================================
+   15. ESTILOS PARA IMPRESIÓN
+   ========================================================================== */
+
+@media print {
+    nav,
+    footer,
+    button {
+        display: none;
+    }
+    
+    section {
+        page-break-inside: avoid;
+    }
+    
+    a {
+        text-decoration: underline;
+    }
+    
+    .animate-float,
+    .animate-glow,
+    .hover-lift {
+        animation: none !important;
+        transform: none !important;
+    }
+}
+
+/* ==========================================================================
+   16. DARK MODE SUPPORT (Opcional para futuras implementaciones)
+   ========================================================================== */
+
+@media (prefers-color-scheme: dark) {
+    /* Los estilos se pueden agregar aquí si se desea soporte de modo oscuro */
+    /* Por ahora, mantenemos el diseño claro como está en el diseño original */
+}
+
+/* ==========================================================================
+   17. ESTILOS PARA TARJETAS Y COMPONENTES
+   ========================================================================== */
+
+/* Mejora de sombras en tarjetas 
+article,
+.hover-lift {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Transiciones suaves para todos los enlaces */
+a {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+a:hover {
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   18. AJUSTES FINALES Y OVERRIDES
+   ========================================================================== */
+
+/* Asegurar que el contenido no se desborde */
+* {
+    box-sizing: border-box;
+}
+
+/* Mejora de espaciado en listas */
+ul, ol {
+    padding-left: 0;
+    list-style: none;
+}
+
+/* Estilos para elementos interactivos */
+button,
+a {
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Mejora de contraste en inputs (si se agregan formularios) */
+input,
+textarea,
+select {
+    font-family: inherit;
+    font-size: 100%;
+}
+
+/* ==========================================================================
+   19. UTILIDADES DE ESPACIADO PERSONALIZADAS
+   ========================================================================== */
+
+.section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+@media (min-width: 640px) {
+    .section-padding {
+        padding-top: 8rem;
+        padding-bottom: 8rem;
+    }
+}
+
+/* ==========================================================================
+   20. ESTADOS DE BOTONES MEJORADOS
+   ========================================================================== */
+
+button:active {
+    transform: scale(0.98);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button:disabled:hover {
+    transform: none;
+}
+
+/* ==========================================================================
+   FIN DE ESTILOS PERSONALIZADOS
+   ========================================================================== */
+.text-gray-600{
+    margin: auto;
+}
